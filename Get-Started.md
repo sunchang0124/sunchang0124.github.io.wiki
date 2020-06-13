@@ -1,5 +1,3 @@
-# Getting start 
-
 There are many tutorials teaching people how to start with SOLID. Considering people might be indifferent programming levels, I recommend you follow the most suitable tutorial based on your background and needs.
 
 - If you don't have any programming experience but want to know and learn to use SOLID. This [tutorial](https://github.com/comunica/Tutorial-Solid-Getting-Started/wiki/Tutorial-walkthrough) might be the best option for you. 
