@@ -8,6 +8,6 @@ About: This is my first tryout to build a SOLID Application for researchers and 
 ***
 
 ### **Topics:**
-1. [About SOLID](https://github.com/sunchang0124/sunchang0124.github.io/wiki/About-SOLID)
-2. [Get Started](https://github.com/sunchang0124/sunchang0124.github.io/wiki/Get-Started)
-3. [Background Learning](https://github.com/sunchang0124/sunchang0124.github.io/wiki/Background-Learning)
+1. [About SOLID](https://github.com/sunchang0124/sunchang0124.github.io/wiki/1.-About-SOLID)
+2. [Get Started](https://github.com/sunchang0124/sunchang0124.github.io/wiki/2.-Get-Started)
+3. [Background Learning](https://github.com/sunchang0124/sunchang0124.github.io/wiki/3.-Background-Learning)
